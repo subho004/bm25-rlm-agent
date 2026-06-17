@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.git
+.gitignore
+.env
+.env.*
+!.env.sample
+.vscode
+.github
+tests
+20260519_062909
